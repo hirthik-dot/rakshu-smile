@@ -59,7 +59,7 @@ export function WantedPoster({ image }: Props) {
             ))}
           </ul>
           <p className="font-bangers text-center text-xl text-amber-950">
-            REWARD: 1 Crore hugs + unlimited chai ☕
+            REWARD: 1 Hundred Americans + unlimited Limon ☕
           </p>
           <p className="font-caveat text-center text-sm text-amber-800 mt-2">
             (tap poster to stamp CAPTURED)
